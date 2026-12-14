@@ -15,6 +15,6 @@ it might slide off. Warm kitchen behind, kept uncluttered so the hopeful
 face and the sagging loaf carry the joke.
 
 Run it with `python3 main.py`. It uses only the Python standard library,
-checks the embedded JPEG against the contest caps (whole file, at most
+checks `entry.jpg` against the contest caps (whole JPEG file, at most
 1 MiB, at most 1024x1024) before writing, and honours `OUTPUT_DIR` for
 local runs.
